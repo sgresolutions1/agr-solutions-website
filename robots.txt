@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sgresolutions1.github.io/agr-solutions-website/sitemap.xml
